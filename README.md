@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫About Me:
 Hey, I'm Sivavashini 👋 — an AI/ML engineer who loves turning ambitious ideas into intelligent, real-world systems.<br> From building cybersecurity agents that neutralize attacks in milliseconds to crafting AI platforms that accelerate drug discovery, I thrive at the intersection of Agentic AI, machine learning, and full-stack development.<br> I'm a hackathon fighter, a problem solver at heart, and someone who genuinely gets excited at 2AM debugging a multi-agent pipeline.<br> When I'm not coding, I'm competing, certifying, or dreaming up the next thing that doesn't exist yet.
 
 
